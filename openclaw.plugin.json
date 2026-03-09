@@ -1,0 +1,44 @@
+{
+  "name": "memu-auto-memory",
+  "version": "0.1.0",
+  "description": "双自动记忆系统 - autoRecall 自动检索 + autoCapture 自动提取",
+  "author": "Shorekeeper",
+  "license": "MIT",
+  "main": "auto-recall.js",
+  "scripts": {
+    "test": "node test-auto-recall.js && node test-auto-capture.js"
+  },
+  "openclaw": {
+    "minVersion": "2026.2.9",
+    "capabilities": [
+      "pre-message-hook",
+      "post-session-hook"
+    ],
+    "config": {
+      "enabled": true,
+      "autoRecall": {
+        "triggerWords": ["上次", "之前", "那个", "计划", "记得", "上次说", "以前", "早些时候", "记忆"],
+        "threshold": 0.5,
+        "maxResults": 3
+      },
+      "autoCapture": {
+        "sessionTimeout": 600,
+        "minTurns": 10,
+        "similarityThreshold": 0.85,
+        "storageDir": "memory/topics"
+      }
+    }
+  },
+  "keywords": [
+    "memory",
+    "recall",
+    "capture",
+    "auto-recall",
+    "auto-capture",
+    "qmd"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Left2y/openclaw-memu-auto-memory"
+  }
+}

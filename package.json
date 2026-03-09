@@ -1,0 +1,30 @@
+{
+  "name": "memu-auto-memory",
+  "version": "0.1.0",
+  "description": "OpenClaw Dual Auto Memory System - autoRecall and autoCapture",
+  "main": "auto-recall.js",
+  "scripts": {
+    "test": "node test-auto-recall.js && node test-auto-capture.js",
+    "test:recall": "node test-auto-recall.js",
+    "test:capture": "node test-auto-capture.js",
+    "test:real": "node scripts/test-real-conversation.js"
+  },
+  "keywords": [
+    "openclaw",
+    "memory",
+    "auto-recall",
+    "auto-capture",
+    "qmd",
+    "skill"
+  ],
+  "author": "Shorekeeper",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Left2y/openclaw-memu-auto-memory"
+  },
+  "homepage": "https://github.com/Left2y/openclaw-memu-auto-memory#readme",
+  "bugs": {
+    "url": "https://github.com/Left2y/openclaw-memu-auto-memory/issues"
+  }
+}
